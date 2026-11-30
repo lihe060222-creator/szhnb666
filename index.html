@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>孙哲瀚 · 最强正太 | 传奇礼赞殿堂</title>
+  <meta name="description" content="孙哲瀚（尊号：最强正太）—— 暮海映霞，巴黎风华。三章高定动态人物礼赞殿堂。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+SC:wght@300;400;500;600&family=Noto+Serif+SC:wght@500;600;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Custom Luxury Halo Cursor -->
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+  <!-- Opening Royal Curtain -->
+  <div class="preloader" id="preloader" role="status" aria-label="加载序幕">
+    <div class="preloader-inner">
+      <div class="preloader-crest">
+        <svg viewBox="0 0 120 120" class="crest-svg" aria-hidden="true">
+          <circle cx="60" cy="60" r="54" fill="none" stroke="url(#goldGrad)" stroke-width="1" stroke-dasharray="6 4" />
+          <circle cx="60" cy="60" r="44" fill="none" stroke="url(#goldGrad)" stroke-width="1.2" opacity="0.65" />
+          <path d="M34 74 L40 46 L53 60 L60 38 L67 60 L80 46 L86 74 Z" fill="none" stroke="url(#goldGrad)" stroke-width="2" stroke-linejoin="round" />
+          <line x1="34" y1="80" x2="86" y2="80" stroke="url(#goldGrad)" stroke-width="2" stroke-linecap="round" />
+          <defs>
+            <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#f9e6b8" />
+              <stop offset="50%" stop-color="#d4a857" />
+              <stop offset="100%" stop-color="#8f6826" />
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+      <p class="preloader-en">THE SUPREME PRODIGY · PARIS</p>
+      <h1 class="preloader-title">孙哲瀚 · 最强正太</h1>
+      <div class="preloader-bar"><span class="preloader-bar-fill"></span></div>
+      <button type="button" class="preloader-skip" id="skipPreloader">步入礼赞殿堂 →</button>
+    </div>
+  </div>
+
+  <!-- Real-time Golden Stardust & Twilight Particle Canvas -->
+  <canvas id="cosmosCanvas" aria-hidden="true"></canvas>
+
+  <!-- Top Haute-Couture Navigation -->
+  <header class="site-header" id="siteHeader">
+    <a href="#page-1" class="brand" data-goto="0">
+      <span class="brand-crown" aria-hidden="true">♛</span>
+      <span class="brand-text">
+        <strong>孙哲瀚</strong>
+        <small>SUPREME PRODIGY</small>
+      </span>
+    </a>
+
+    <nav class="chapter-nav" aria-label="三页篇章导航">
+      <button type="button" class="nav-pill active" data-goto="0">
+        <span class="nav-num">壹</span>
+        <span class="nav-label">冕旒序章</span>
+      </button>
+      <button type="button" class="nav-pill" data-goto="1">
+        <span class="nav-num">贰</span>
+        <span class="nav-label">绝世风华</span>
+      </button>
+      <button type="button" class="nav-pill" data-goto="2">
+        <span class="nav-num">叁</span>
+        <span class="nav-label">巴黎加冕</span>
+      </button>
+    </nav>
+
+    <div class="header-meta">
+      <span class="coord-badge">
+        <span class="pulse-dot"></span>
+        FRANCE · PARIS
+      </span>
+      <button type="button" class="chime-toggle" id="chimeToggle" title="切换礼赞星音反馈" aria-pressed="true">
+        <span class="chime-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <span class="chime-label">星音</span>
+      </button>
+    </div>
+    <div class="scroll-progress" id="scrollProgress"></div>
+  </header>
+
+  <!-- Right-Side Chapter Indicator Rail -->
+  <aside class="chapter-rail" aria-label="页码指示">
+    <button type="button" class="rail-dot active" data-goto="0" aria-label="第壹页：冕旒序章">
+      <span class="rail-idx">01</span>
+      <span class="rail-name">序章</span>
+    </button>
+    <span class="rail-line"></span>
+    <button type="button" class="rail-dot" data-goto="1" aria-label="第贰页：绝世风华">
+      <span class="rail-idx">02</span>
+      <span class="rail-name">铭刻</span>
+    </button>
+    <span class="rail-line"></span>
+    <button type="button" class="rail-dot" data-goto="2" aria-label="第叁页：巴黎加冕">
+      <span class="rail-idx">03</span>
+      <span class="rail-name">加冕</span>
+    </button>
+  </aside>
+
+  <!-- Main 3-Page Snap Scroll Container -->
+  <main class="pages-scroller" id="pagesScroller">
+    <!-- ==================== PAGE 1: 壹 · 冕旒序章 ==================== -->
+    <section class="page page-hero is-visible" id="page-1" data-page="0">
+      <div class="page-bg page-bg-1" aria-hidden="true"></div>
+      <div class="ambient-orb orb-sapphire" aria-hidden="true"></div>
+      <div class="ambient-orb orb-amber" aria-hidden="true"></div>
+
+      <div class="page-container hero-grid">
+        <!-- Left Editorial Tribute -->
+        <div class="hero-copy reveal-group">
+          <div class="chapter-kicker">
+            <span class="calligraphy-num">壹</span>
+            <div class="chapter-titles">
+              <span class="chapter-cn">· 序章：少年至尊</span>
+              <span class="chapter-en">CHAPTER I · THE SUPREME PRODIGY</span>
+            </div>
+          </div>
+
+          <div class="gold-rule"></div>
+
+          <div class="identity-lockup">
+            <div class="hero-name-block">
+              <span class="eyebrow-tag">LEGENDARY PERSONA</span>
+              <h1 class="hero-name">孙哲瀚</h1>
+            </div>
+            <div class="vertical-divider" aria-hidden="true"></div>
+            <div class="honorific-block">
+              <span class="honorific-label">至高尊号</span>
+              <div class="honorific-title-wrap">
+                <span class="honorific-crown">♛</span>
+                <h2 class="honorific-title">最强正太</h2>
+              </div>
+              <span class="honorific-sub">L'ENFANT SOUVERAIN</span>
+            </div>
+          </div>
+
+          <div class="meta-strip">
+            <div class="meta-chip" title="大道至简，一点定乾坤">
+              <span class="meta-key">极简昵称</span>
+              <strong class="meta-val mono-dot">.</strong>
+            </div>
+            <span class="meta-sep">|</span>
+            <div class="meta-chip">
+              <span class="meta-key">漫步坐标</span>
+              <strong class="meta-val">法国 · 巴黎</strong>
+            </div>
+            <span class="meta-sep">|</span>
+            <div class="meta-chip">
+              <span class="meta-key">专属印记</span>
+              <strong class="meta-val mono-code">ks101229</strong>
+            </div>
+          </div>
+
+          <p class="hero-manifesto">
+            暮海映绯霞，长风拂少年。<br />
+            他以清澈纯粹之姿立于时代潮头，集不染尘埃的少年灵气与执掌乾坤的巅峰锋芒于一身——无需万语千言，世人皆敬称其为<strong>「最强正太」</strong>。
+          </p>
+
+          <div class="hero-actions">
+            <button type="button" class="btn-gold" data-goto="1">
+              <span>品读绝世风华</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+            </button>
+            <button type="button" class="btn-ghost" data-goto="2">
+              <span>瞻仰巴黎名流档案</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Right 3D Interactive Twilight Portrait Medallion -->
+        <div class="hero-visual reveal-group">
+          <div class="orbital-stage">
+            <svg class="orbital-rings" viewBox="0 0 500 500" aria-hidden="true">
+              <circle cx="250" cy="250" r="232" fill="none" stroke="rgba(218,176,103,0.18)" stroke-width="1" stroke-dasharray="3 9" class="spin-slow" />
+              <circle cx="250" cy="250" r="198" fill="none" stroke="rgba(218,176,103,0.32)" stroke-width="1" class="spin-reverse" />
+              <circle cx="250" cy="18" r="4" fill="#f5d99b" />
+              <circle cx="448" cy="250" r="3" fill="#ff7c4d" />
+              <circle cx="52" cy="250" r="3" fill="#5da2ff" />
+            </svg>
+
+            <div class="tilt-card portrait-monolith" data-tilt>
+              <div class="tilt-glare"></div>
+              <div class="portrait-frame">
+                <img src="assets/avatar.png" alt="孙哲瀚 暮海晚霞剪影头像" class="portrait-img" />
+                <div class="portrait-vignette"></div>
+                <div class="portrait-caption">
+                  <span class="caption-badge">TWILIGHT SILHOUETTE</span>
+                  <div class="caption-main">
+                    <strong>孙哲瀚 · 最强正太</strong>
+                    <span>PARIS, FRANCE · 48°51'N 2°21'E</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Floating Luxury Callout Badges -->
+            <div class="float-badge badge-top-right">
+              <span class="badge-icon">✦</span>
+              <div>
+                <small>HONORIFIC RANK</small>
+                <strong>NO.01 最强正太</strong>
+              </div>
+            </div>
+
+            <div class="float-badge badge-bottom-left">
+              <span class="badge-icon">◈</span>
+              <div>
+                <small>SIGNATURE ALIAS</small>
+                <strong>极简代号「 . 」</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <button type="button" class="scroll-cue" data-goto="1" aria-label="前往第二页">
+        <span>SCROLL · 第贰章</span>
+        <i class="cue-line"></i>
+      </button>
+    </section>
+
+    <!-- ==================== PAGE 2: 贰 · 绝世风华 ==================== -->
+    <section class="page page-chronicle" id="page-2" data-page="1">
+      <div class="watermark-kanji" aria-hidden="true">风华绝代</div>
+      <div class="ambient-orb orb-gold-center" aria-hidden="true"></div>
+
+      <div class="page-container chronicle-layout">
+        <div class="section-head reveal-group">
+          <div class="chapter-kicker">
+            <span class="calligraphy-num">贰</span>
+            <div class="chapter-titles">
+              <span class="chapter-cn">· 铭刻：经纬赞词</span>
+              <span class="chapter-en">CHAPTER II · FOUR PILLARS OF RADIANCE</span>
+            </div>
+          </div>
+          <p class="section-lead">
+            少年感是岁月最慷慨的馈赠，「最强」则是实力铸就的王冠。四大维度，铭刻孙哲瀚独步天下的绝世风采。
+          </p>
+        </div>
+
+        <div class="chronicle-body">
+          <!-- Left: 4 Interactive Praise Cards -->
+          <div class="pillars-grid reveal-group">
+            <article class="pillar-card spotlight-card">
+              <div class="pillar-top">
+                <span class="pillar-index">01 / PURE YOUTH</span>
+                <span class="pillar-score">纯粹度 100%</span>
+              </div>
+              <h3 class="pillar-title">清朗少年，<em>星眸映海</em></h3>
+              <p class="pillar-desc">
+                立于沧海晚霞之间，眉眼间尽是少年初见般的澄澈与隽永。任凭世事喧嚣，他自保有一方不染纤尘的赤子晴空，一眼万年，动人心魄。
+              </p>
+              <div class="aura-meter"><span style="--target-width: 100%"></span></div>
+            </article>
+
+            <article class="pillar-card spotlight-card">
+              <div class="pillar-top">
+                <span class="pillar-index">02 / SOVEREIGNTY</span>
+                <span class="pillar-score">统治力 MAX</span>
+              </div>
+              <h3 class="pillar-title">至尊冠冕，<em>最强之名</em></h3>
+              <p class="pillar-desc">
+                「最强正太」四字，乃万众折服的巅峰勋章。柔可如春风化雨，刚可似利剑出鞘；以超然卓绝的魅力与格局，稳坐无可替代的传奇王座。
+              </p>
+              <div class="aura-meter"><span style="--target-width: 100%"></span></div>
+            </article>
+
+            <article class="pillar-card spotlight-card">
+              <div class="pillar-top">
+                <span class="pillar-index">03 / PARISIAN ELEGANCE</span>
+                <span class="pillar-score">风雅值 99.9%</span>
+              </div>
+              <h3 class="pillar-title">塞纳风骨，<em>浪漫入魂</em></h3>
+              <p class="pillar-desc">
+                坐标法国巴黎，将塞纳河畔的古典浪漫与东方少年的清贵气度浑然相融。漫步光之城下，动静皆成画报，举手投足尽显高定名流格调。
+              </p>
+              <div class="aura-meter"><span style="--target-width: 99.5%"></span></div>
+            </article>
+
+            <article class="pillar-card spotlight-card">
+              <div class="pillar-top">
+                <span class="pillar-index">04 / ZENITH CODE</span>
+                <span class="pillar-score">辨识度 TOP 1</span>
+              </div>
+              <h3 class="pillar-title">大道至简，<em>一点乾坤</em></h3>
+              <p class="pillar-desc">
+                微信昵称唯留一枚极简句点「 . 」—— 删繁就简，返璞归真。真正的传奇从不倚仗繁复辞藻，轻轻一点，便足以汇聚全场星光。
+              </p>
+              <div class="aura-meter"><span style="--target-width: 100%"></span></div>
+            </article>
+          </div>
+
+          <!-- Right: Sculptural Royal Crown Showcase & Live Metrics -->
+          <aside class="emblem-showcase reveal-group">
+            <div class="emblem-card tilt-card" data-tilt>
+              <div class="tilt-glare"></div>
+              <div class="emblem-img-wrap">
+                <img src="assets/royal-emblem.jpg" alt="24K香槟金与蓝宝石至尊皇冠徽章" class="emblem-img" />
+              </div>
+              <div class="emblem-quote">
+                <span class="emblem-tag">CROWN OF ETERNAL YOUTH</span>
+                <h4>“出走半生仍是少年，未及加冠已是巅峰。”</h4>
+              </div>
+              <div class="metrics-row">
+                <div class="metric-item">
+                  <strong class="counter" data-target="100" data-suffix="%">100%</strong>
+                  <span>少年灵气</span>
+                </div>
+                <div class="metric-item">
+                  <strong class="counter" data-target="1" data-prefix="NO.">NO.1</strong>
+                  <span>最强尊号</span>
+                </div>
+                <div class="metric-item">
+                  <strong>∞</strong>
+                  <span>传奇魅力</span>
+                </div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <button type="button" class="scroll-cue" data-goto="2" aria-label="前往第三页">
+        <span>SCROLL · 第叁章</span>
+        <i class="cue-line"></i>
+      </button>
+    </section>
+
+    <!-- ==================== PAGE 3: 叁 · 巴黎加冕 ==================== -->
+    <section class="page page-coronation" id="page-3" data-page="2">
+      <div class="paris-backdrop" aria-hidden="true">
+        <img src="assets/paris-twilight.jpg" alt="" class="paris-bg-img" />
+        <div class="paris-overlay"></div>
+      </div>
+
+      <div class="page-container coronation-grid">
+        <!-- Left: Grand Coronation Eulogy & Interactive Salute -->
+        <div class="coronation-left reveal-group">
+          <div class="chapter-kicker">
+            <span class="calligraphy-num">叁</span>
+            <div class="chapter-titles">
+              <span class="chapter-cn">· 殿堂：传奇加冕</span>
+              <span class="chapter-en">CHAPTER III · CORONATION IN PARIS</span>
+            </div>
+          </div>
+
+          <h2 class="coronation-headline">
+            最强正太 · <span>孙哲瀚</span>
+          </h2>
+          <p class="coronation-sub">
+            以纯粹少年之心加冕荣耀王座，从暮色沧海到巴黎星河，时光为证，风华长存，万众敬仰。
+          </p>
+
+          <!-- Rotating Golden Praise Ticker Box -->
+          <div class="praise-carousel" aria-live="polite">
+            <span class="quote-mark">“</span>
+            <p class="praise-verse" id="praiseVerse">
+              塞纳河的晚风记得他的剪影，星辰与晚霞皆是「最强正太」的冕旒。
+            </p>
+          </div>
+
+          <!-- Interactive Crown Salute Action -->
+          <div class="salute-panel">
+            <button type="button" class="btn-salute" id="saluteBtn">
+              <span class="salute-crown">♛</span>
+              <span class="salute-text">献上皇冠礼赞</span>
+              <span class="salute-burst-hint">+1</span>
+            </button>
+
+            <div class="salute-stats">
+              <span class="salute-label">全球星辰礼赞热度</span>
+              <strong class="salute-count" id="saluteCount">10,229</strong>
+            </div>
+          </div>
+
+          <div class="footer-crest-note">
+            <span>✦ DEDICATED TO SUN ZHEHAN</span>
+            <span>·</span>
+            <span>PARIS, FRANCE</span>
+            <span>·</span>
+            <span>THE SUPREME PRODIGY</span>
+          </div>
+        </div>
+
+        <!-- Right: 3D Black-Gold VIP Profile Dossier Card -->
+        <div class="coronation-right reveal-group">
+          <div class="vip-dossier tilt-card" data-tilt>
+            <div class="tilt-glare"></div>
+            <div class="vip-border-glow"></div>
+
+            <div class="vip-header">
+              <span class="vip-chip">ROYAL DOSSIER · 尊贵名流档案</span>
+              <span class="vip-serial">NO · KS-101229</span>
+            </div>
+
+            <div class="vip-profile-row">
+              <div class="vip-avatar-wrap">
+                <img src="assets/avatar.png" alt="孙哲瀚头像" class="vip-avatar" />
+                <span class="vip-crown-pin" title="尊号：最强正太">♛</span>
+              </div>
+              <div class="vip-identity">
+                <div class="vip-name-line">
+                  <h3>孙哲瀚</h3>
+                  <span class="gender-glyph" title="人物标识">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"/></svg>
+                  </span>
+                </div>
+                <span class="vip-honor-pill">尊号：最强正太</span>
+              </div>
+            </div>
+
+            <dl class="vip-fields">
+              <div class="vip-field">
+                <dt>昵称</dt>
+                <dd><span class="alias-dot">.</span> <small class="field-note">极简留白 · 一点乾坤</small></dd>
+              </div>
+              <div class="vip-field">
+                <dt>微信号</dt>
+                <dd class="wechat-dd">
+                  <code id="wechatIdText">ks101229</code>
+                  <button type="button" class="copy-btn" id="copyWechatBtn">复制微信号</button>
+                </dd>
+              </div>
+              <div class="vip-field">
+                <dt>地区</dt>
+                <dd>
+                  <span class="region-val">法国 巴黎</span>
+                  <small class="field-note">Paris, Île-de-France</small>
+                </dd>
+              </div>
+            </dl>
+
+            <div class="vip-card-footer">
+              <button type="button" class="raw-card-trigger" id="openCardModalBtn">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M15 9h3M15 13h3M7 16h10"/></svg>
+                <span>核验原始名片影像</span>
+              </button>
+              <button type="button" class="back-top-btn" data-goto="0">返回序章 ↑</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Original Profile Card Lightbox Modal -->
+  <div class="card-modal" id="cardModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <h4 id="modalTitle">孙哲瀚 · 原始档案名片</h4>
+        <button type="button" class="modal-close" id="closeCardModalBtn" aria-label="关闭弹窗">✕</button>
+      </div>
+      <div class="modal-body">
+        <img src="assets/profile-card.jpg" alt="孙哲瀚基本信息原图：昵称 .，微信号 ks101229，地区 法国 巴黎" class="raw-card-img" />
+      </div>
+    </div>
+  </div>
+
+  <!-- Luxury Toast Notification -->
+  <div class="luxury-toast" id="luxuryToast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
